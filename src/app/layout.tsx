@@ -63,6 +63,9 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
+  // Verifies domain ownership for Google AdSense (the ads themselves run on
+  // pinpoint.heypratikk.com, which is covered by this domain).
+  other: { "google-adsense-account": "ca-pub-2230821140260671" },
 };
 
 const jsonLd = {
